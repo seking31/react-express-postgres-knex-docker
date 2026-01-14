@@ -1,0 +1,125 @@
+.kcList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-width: fit-content;
+    padding: 1rem;
+}
+
+.kc {
+    width: 100%;
+    max-width: 90rem;
+    padding: 6rem;
+
+    font-family: var(--kc-font-body);
+    color: var(--kc-text);
+
+    background: var(--kc-bg);
+    border: var(--kc-border-width) solid var(--kc-border);
+    border-radius: var(--kc-radius-lg);
+    box-shadow: var(--kc-shadow);
+}
+
+.kc__title {
+    display: flex;
+    font-size: 2rem;
+}
+
+.kc__img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    margin-bottom: 0.75rem;
+    border: var(--kc-border-width) solid var(--kc-border);
+    border-radius: var(--kc-radius-md);
+}
+
+.kc__choices {
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+
+    border: none;
+    padding: 1rem 0;
+    margin: 4rem 0;
+    font-size: 2rem;
+    border-block-start: var(--kc-border-width) solid black;
+}
+
+.kc__choices span {
+    margin-left: 3rem;
+}
+
+.kc__choices label {
+    height: 5rem;
+    padding-top: 3rem;
+}
+
+
+.kc__choice:hover {
+    background: var(--kc-bg-muted);
+}
+
+.kc__choice input,
+.kc__choice--selected input {
+    accent-color: var(--kc-accent);
+}
+
+.kc__choice--selected {
+    border: 0.3125rem solid var(--kc-purple);
+}
+
+.kc__feedback {
+    padding: 0.625rem 0.75rem;
+    background: var(--kc-success-bg);
+    border: var(--kc-border-width) solid var(--kc-success);
+    border-radius: var(--kc-radius-md);
+}
+
+.kc__feedback p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.kc__actions_button {
+    border: none;
+    text-transform: uppercase;
+    padding: 2rem;
+    width: min(20rem);
+    border-radius: 9999px;
+
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+
+    margin: 1.5rem;
+    display: inline-flex;
+    justify-content: center;
+}
+
+.kc__actions_button_submit {
+
+    background-color: var(--kc-purple);
+    color: white;
+
+}
+
+.kc__actions_button_retry {
+    border: var(--kc-border-width) solid var(--kc-border);
+
+}
+
+.kc__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.kc__result {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}

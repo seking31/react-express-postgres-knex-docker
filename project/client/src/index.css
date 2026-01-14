@@ -1,0 +1,71 @@
+/* -----------------------------
+   Global / Utility Styles
+   ----------------------------- */
+:root {
+  --kc-text: #000;
+  --kc-bg: #fff;
+  --kc-bg-muted: #f7f7f7;
+
+  --kc-border: #0000001a;
+  --kc-success: #74bb44;
+  --kc-critical: #eb0000;
+  --kc-accent: #00aff0;
+  --kc-success-bg: #f6fff0;
+  --kc-purple: #6f3ca5;
+
+  --kc-font-body: system-ui, sans-serif;
+  --kc-font-heading: system-ui, sans-serif;
+
+  --kc-radius-md: 4px;
+  --kc-radius-lg: 8px;
+  --kc-border-width: 1px;
+  --kc-shadow: 0 2px 6px 0 #00000029;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    'Lato',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.error {
+  color: var(--kc-critical)
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sr-only:focus,
+.sr-only:focus-visible {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
